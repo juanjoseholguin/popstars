@@ -62,3 +62,19 @@ draw()
 /* photos drift a little */
 if (!calm) { const P = [...document.querySelectorAll('.photo img')], H = [$('.h1'), $('.h2')]; let q = 0; const run = () => { q = 0; const h = innerHeight; P.forEach((p) => { const r = p.parentElement.getBoundingClientRect(); if (r.top < h && r.bottom > 0) p.style.translate = `0 ${((r.top + r.height / 2 - h / 2) / h * -7).toFixed(2)}%` }); if (scrollY < h) H.forEach((m, i) => { m.style.translate = `0 ${scrollY * (i ? -.28 : -.12)}px`; m.style.rotate = scrollY / h * (i ? -16 : 12) + 'deg' }) }; addEventListener('scroll', () => { q ||= requestAnimationFrame(run) }, { passive: true }); run() }
 addEventListener('scroll', () => document.body.classList.toggle('past', scrollY > innerHeight * .8), { passive: true })
+
+/* ingredients */
+const IN = [
+  ['Sliced fruit is set against the mould first, so you see it before you taste it.', ['Strawberries', 'Cream', 'Whole milk', 'Cane sugar', 'Lemon'], 'Contains milk.'],
+  ['Cut in cubes and left chunky. The black dots are passion fruit seeds, and you can eat them.', ['Mango', 'Passion fruit', 'Cream', 'Cane sugar', 'Lime'], 'Contains milk.'],
+  ['Frozen first, dipped second. That is why the chocolate cracks.', ['Coconut cream', 'Cherry', 'Dark chocolate', 'Grated coconut'], 'Contains coconut. May contain milk.'],
+  ['The fruit goes in last and gets stirred twice. A third time and it all turns purple.', ['Blackberries', 'Cream', 'Whole milk', 'Cane sugar', 'Vanilla'], 'Contains milk.'],
+  ['Roasted here, chopped by hand and pressed on while the cream is still soft.', ['Pistachios', 'Cream', 'Whole milk', 'Cane sugar', 'Sea salt'], 'Contains milk and nuts.'],
+]
+$('#itabs').innerHTML = F.map((f, i) => `<button role="tab" data-i="${i}"><span>${f.name}</span></button>`).join('')
+function inside(i) { const f = F[i], s = $('#inside'); s.style.setProperty('--bg', f.bg); s.style.setProperty('--ink2', f.ink); $('#itx').textContent = IN[i][0]; $('#ili').innerHTML = IN[i][1].map((x) => `<li>${x}</li>`).join(''); $('#ial').textContent = IN[i][2]
+  document.querySelectorAll('#itabs button').forEach((b, k) => b.setAttribute('aria-selected', k === i)); const p = $('#ipop'); p.src = img(f); p.alt = `${f.name} cream pop`; if (!calm) p.animate([{ transform: 'translateY(60px) rotate(26deg)', opacity: 0 }, {}], { duration: 520, easing: 'cubic-bezier(.2,1.3,.35,1)' }) }
+$('#itabs').onclick = (e) => { const b = e.target.closest('button'); if (b) inside(+b.dataset.i) }; inside(3)
+/* the trip home */
+const trip = () => { const m = +$('#far').value; $('#mins').textContent = m + ' minutes'; $('#melt').textContent = m <= 15 ? 'You’re fine. The box keeps them hard for about twenty.' : m <= 35 ? 'Ask for the ice bag. It’s free and it buys you half an hour.' : 'Ice bag, and eat one on the way. We won’t tell the other five.' }
+$('#far').oninput = trip; trip()

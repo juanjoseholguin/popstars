@@ -8,7 +8,7 @@
 <meta name="description" content="Five cream pops churned with real fruit. Pick six, choose a pickup time and order straight from the shop on WhatsApp. Concept by Juan José Holguín."/>
 <meta name="theme-color" content="#c4122b"/><link rel="icon" href="/icon.svg"/></head>
 <body>
-<header><a class="logo" href="#top">Popstars</a><nav><a href="#flavours">Flavours</a><a href="#box">Build yours</a><a href="#shop">The box</a></nav><button class="pill" id="open">Box <b id="count">0/6</b></button></header>
+<header><a class="logo" href="#top">Popstars</a><nav><a href="#flavours">Flavours</a><a href="#box">Build yours</a><a href="#inside">Ingredients</a><a href="#shop">The box</a></nav><button class="pill" id="open">Box <b id="count">0/6</b></button></header>
 <main>
 <section id="top" class="hero"><canvas id="cream" aria-label="Popstars, written with a finger in strawberry cream"></canvas><h1 class="sr">Popstars</h1>
   <img class="h1" src="/i/strawberry.webp" alt="Strawberry cream pop with a jam ripple"/><img class="h2" src="/i/coconut.webp" alt="Coconut cream pop dipped in dark chocolate"/>
@@ -20,9 +20,14 @@
 <section id="box" class="box"><div class="side"><h2>Six to a box.</h2><p>Tap a flavour to drop it in. Tap a pop to take it out.</p><div class="chips" id="chips"></div><button class="link" id="mix">Surprise me</button></div>
   <div class="tray" id="tray" aria-label="Your box"></div>
   <form class="order" id="order"><fieldset><legend>Pickup today</legend><div id="slots"></div></fieldset><label>Name<input id="who" autocomplete="given-name" required/></label><div class="sum"><span>Total</span><b id="total">$0</b></div><button class="btn" id="send">Order on WhatsApp</button><p id="hint" role="status"></p></form></section>
-<section class="photo ice"><img src="/i/ice.webp" loading="lazy" alt="Three cream pops on ice with strawberries"/></section>
-<section id="shop" class="photo packed"><img src="/i/box.webp" loading="lazy" alt="Popstars box of six with a strawberry pop and a coconut pop in front"/><h2>Packed to share.<br/>Or not.</h2></section>
-<section class="photo street"><img src="/i/street.webp" loading="lazy" alt="Three Popstars posters on a brick wall"/></section>
+<section class="how"><h2>From here to your hand.</h2><ol>
+  <li><img src="/i/mango.webp" loading="lazy" alt=""/><h3>Fill the box</h3><p>Six pops, any mix. All the same flavour is fine too.</p></li>
+  <li><img src="/i/berry.webp" loading="lazy" alt=""/><h3>Choose a time</h3><p>Pickup slots run every twenty minutes, so nothing sits out.</p></li>
+  <li><img src="/i/pistachio.webp" loading="lazy" alt=""/><h3>Send the order</h3><p>WhatsApp opens with everything written. You press send.</p></li></ol></section>
+<section id="inside" class="inside"><div class="itext"><h2>What’s in it</h2><div class="itabs" id="itabs" role="tablist" aria-label="Flavour"></div><p id="itx" class="itx" aria-live="polite"></p><ul id="ili" class="ili"></ul><p id="ial" class="ial"></p></div><div class="ipop"><img id="ipop" src="/i/strawberry.webp" alt=""/></div></section>
+<section class="home"><figure><img src="/i/ice.webp" loading="lazy" width="2000" height="1254" alt="Three cream pops on ice with strawberries"/></figure><div><h2>How far is home?</h2><output id="mins">15 minutes</output><input id="far" type="range" min="5" max="60" step="5" value="15" aria-label="Minutes to get home"/><p id="melt" aria-live="polite"></p></div></section>
+<section id="shop" class="whole pinkbg"><h2>Packed to share. Or not.</h2><figure><img src="/i/box.webp" loading="lazy" width="2000" height="1440" alt="Popstars box of six with a strawberry pop and a coconut pop in front"/></figure></section>
+<section class="whole redbg"><h2>Look for the wall.</h2><figure><img src="/i/street.webp" loading="lazy" width="2000" height="1254" alt="Three Popstars posters on a brick wall"/></figure><a class="btn ghost" href="#box">Fill your box</a></section>
 </main>
 <footer><p class="big" aria-hidden="true">Popstars</p><p>A concept shop by Juan José Holguín. The ordering works; the shop isn’t real yet.</p></footer>
 <script type="module" src="/src/main.js"></script></body></html>
