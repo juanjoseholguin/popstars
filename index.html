@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Popstars · Cream pops, churned with real fruit</title>
+<meta property="og:title" content="Popstars. Cream pops, churned with real fruit" />
+<meta property="og:url" content="https://popstars-shop.vercel.app" />
+<meta property="og:image" content="https://popstars-shop.vercel.app/share.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="description" content="Five cream pops churned with real fruit. Pick six, choose a pickup time and order straight from the shop on WhatsApp. Concept by Juan José Holguín."/>
+<meta name="theme-color" content="#c4122b"/><link rel="icon" href="/icon.svg"/></head>
+<body>
+<header><a class="logo" href="#top">Popstars</a><nav><a href="#flavours">Flavours</a><a href="#box">Build yours</a><a href="#shop">The box</a></nav><button class="pill" id="open">Box <b id="count">0/6</b></button></header>
+<main>
+<section id="top" class="hero"><canvas id="cream" aria-label="Popstars, written with a finger in strawberry cream"></canvas><h1 class="sr">Popstars</h1>
+  <img class="h1" src="/i/strawberry.webp" alt="Strawberry cream pop with a jam ripple"/><img class="h2" src="/i/coconut.webp" alt="Coconut cream pop dipped in dark chocolate"/>
+  <div class="intro"><p>Cream pops, churned slow with real fruit.</p><div><a class="btn" href="#flavours">Pick a flavour</a><button class="btn ghost" id="smooth">Smooth the cream</button></div></div></section>
+<section id="flavours" class="fl"><h2 id="fn" aria-live="polite"></h2><div class="stagepop" id="sp"></div>
+  <div class="info"><p id="fd"></p><p class="price" id="fp"></p><button class="btn" id="add">Add to box</button></div>
+  <div class="pick" id="pick" role="radiogroup" aria-label="Flavour"></div></section>
+<section class="photo macro"><img src="/i/macro.webp" loading="lazy" alt="A bitten strawberry cream pop up close"/><h2>Churned slow.<br/>Gone fast.</h2></section>
+<section id="box" class="box"><div class="side"><h2>Six to a box.</h2><p>Tap a flavour to drop it in. Tap a pop to take it out.</p><div class="chips" id="chips"></div><button class="link" id="mix">Surprise me</button></div>
+  <div class="tray" id="tray" aria-label="Your box"></div>
+  <form class="order" id="order"><fieldset><legend>Pickup today</legend><div id="slots"></div></fieldset><label>Name<input id="who" autocomplete="given-name" required/></label><div class="sum"><span>Total</span><b id="total">$0</b></div><button class="btn" id="send">Order on WhatsApp</button><p id="hint" role="status"></p></form></section>
+<section class="photo ice"><img src="/i/ice.webp" loading="lazy" alt="Three cream pops on ice with strawberries"/></section>
+<section id="shop" class="photo packed"><img src="/i/box.webp" loading="lazy" alt="Popstars box of six with a strawberry pop and a coconut pop in front"/><h2>Packed to share.<br/>Or not.</h2></section>
+<section class="photo street"><img src="/i/street.webp" loading="lazy" alt="Three Popstars posters on a brick wall"/></section>
+</main>
+<footer><p class="big" aria-hidden="true">Popstars</p><p>A concept shop by Juan José Holguín. The ordering works; the shop isn’t real yet.</p></footer>
+<script type="module" src="/src/main.js"></script></body></html>

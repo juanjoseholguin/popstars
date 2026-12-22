@@ -1,0 +1,12 @@
+node_modules
+dist
+.vercel
+.env*
+*.log
+blender/out
+blender/__pycache__
+blender/res
+HANDOFF.md
+
+.vercel
+.env*

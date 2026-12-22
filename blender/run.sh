@@ -1,0 +1,1 @@
+for k in cut_strawberry cut_mango cut_coconut cut_berry cut_pistachio; do C:/Users/jjhol/AppData/Local/Temp/claude/s/698059823146/scratchpad/bpyenv/Scripts/python.exe scenes.py $k 2>&1 | grep -E "Error|DONE|Time: "; done
