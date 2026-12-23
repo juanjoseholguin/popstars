@@ -40,3 +40,5 @@ h3{font:400 clamp(28px,2.6vw,40px)/1.05 Shrikhand,serif}.how,.inside,.home,.whol
 .whole{display:grid;justify-items:center;gap:clamp(30px,4vw,56px);text-align:center}.whole figure{width:min(100%,calc(78svh*1.5))}.whole h2{font-size:clamp(48px,7vw,112px)}.pinkbg{background:var(--pink);color:var(--red)}.redbg{background:var(--red);color:var(--cream)}
 @media(max-width:1100px){.how ol{grid-template-columns:1fr;gap:64px}}
 @media(max-width:820px){.how li{padding:28px 24px 30px 142px;min-height:210px}.how li img{height:260px;left:12px;bottom:-22px}.inside,.home{grid-template-columns:1fr}.ipop{height:62svh;order:-1}.itabs{margin:22px 0}.itabs button{padding:10px 15px;font-size:16px}figure img{border-radius:22px}.whole figure{width:100%}}
+/* No WebGL, no cream to smooth */
+.hero.still #smooth { display: none; }
